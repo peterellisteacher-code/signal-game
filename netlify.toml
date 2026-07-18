@@ -1,0 +1,21 @@
+# Netlify config for SIGNAL — static Godot 4.7 web export.
+# The build is produced locally by the Godot headless exporter into build/web/
+# and deployed via the Netlify CLI. No server-side build step runs on Netlify.
+
+[build]
+  publish = "build/web"
+
+# Cross-origin isolation headers.
+# Harmless for the non-threaded export; REQUIRED if a threaded export is ever used
+# (Godot needs SharedArrayBuffer, which the browser only grants under isolation).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cross-Origin-Opener-Policy = "same-origin"
+    Cross-Origin-Embedder-Policy = "require-corp"
+
+# Correct MIME type for the WebAssembly module.
+[[headers]]
+  for = "/*.wasm"
+  [headers.values]
+    Content-Type = "application/wasm"

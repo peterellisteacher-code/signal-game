@@ -1,0 +1,1317 @@
+{
+  "broadcasts": [
+    {
+      "id": "equiv_01",
+      "fallacy": "equivocation",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "A feather is light. What is light cannot be dark. Therefore, a feather cannot be dark."
+        }
+      ],
+      "break_zone": [
+        20,
+        49
+      ],
+      "reveal": {
+        "name": "Equivocation",
+        "plain": "Equivocation occurs when a single term shifts meaning between premises and conclusion.",
+        "tell": "Watch for: a key term that changes meaning between premises and conclusion."
+      },
+      "hints": [
+        "Which word means two different things here?",
+        "If 'light' means two different things here, which sentence uses which meaning?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The conclusion follows from the premises, but the argument relies on a term that shifts in meaning (equivocation)."
+    },
+    {
+      "id": "equiv_02",
+      "fallacy": "equivocation",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "You said you'd be 'free' after school. A free person can do anything they want. So you must be lying about having homework."
+        }
+      ],
+      "break_zone": [
+        39,
+        79
+      ],
+      "reveal": {
+        "name": "Equivocation",
+        "plain": "Equivocation occurs when a single term shifts meaning between premises and conclusion.",
+        "tell": "Watch for: a key term that changes meaning between premises and conclusion."
+      },
+      "hints": [
+        "Look for a word that's being used in two different ways.",
+        "What does 'free' mean in the first sentence? What about the second? Are they the same?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The conclusion follows from the premises, but the argument relies on a term that shifts in meaning (equivocation)."
+    },
+    {
+      "id": "loaded_01",
+      "fallacy": "loaded_question",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "So you cheated on the test because you're not smart enough to pass it on your own?"
+        }
+      ],
+      "break_zone": [
+        3,
+        26
+      ],
+      "reveal": {
+        "name": "Loaded Question",
+        "plain": "A question that buries an unproven assumption inside itself.",
+        "tell": "Watch for: a question that assumes something bad before you even answer."
+      },
+      "hints": [
+        "What does this question assume before you answer?",
+        "What does this question assume before you can even answer it?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The question is doing more than asking: it smuggles in a claim you are expected to accept before you can answer."
+    },
+    {
+      "id": "loaded_02",
+      "fallacy": "loaded_question",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Have you stopped wasting your parents' money on that useless degree yet?"
+        }
+      ],
+      "break_zone": [
+        17,
+        44
+      ],
+      "reveal": {
+        "name": "Loaded Question",
+        "plain": "A question that buries an unproven assumption inside itself.",
+        "tell": "Watch for: a question that assumes something bad before you even answer."
+      },
+      "hints": [
+        "What's the hidden assumption here?",
+        "How many unproven claims can you find buried inside this single question?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The question is doing more than asking: it smuggles in a claim you are expected to accept before you can answer."
+    },
+    {
+      "id": "circular_01",
+      "fallacy": "circular_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "I'm always right because I never make mistakes."
+        }
+      ],
+      "break_zone": [
+        25,
+        46
+      ],
+      "reveal": {
+        "name": "Circular Reasoning",
+        "plain": "Circular reasoning: the premise assumes the truth of the conclusion rather than providing independent evidence.",
+        "tell": "Watch for: circular reasoning, where the premise assumes the truth of the conclusion."
+      },
+      "hints": [
+        "Can you tell the difference between the claim and the reason here?",
+        "Can you find the part that's supposed to be the REASON and the part that's the CLAIM?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "This may appear to offer support, but verify whether the premise adds independent evidence or restates the conclusion."
+    },
+    {
+      "id": "circular_02",
+      "fallacy": "circular_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "This book is trustworthy because it says so right here in the introduction."
+        }
+      ],
+      "break_zone": [
+        25,
+        43
+      ],
+      "reveal": {
+        "name": "Circular Reasoning",
+        "plain": "Circular reasoning: the premise assumes the truth of the conclusion rather than providing independent evidence.",
+        "tell": "Watch for: circular reasoning, where the premise assumes the truth of the conclusion."
+      },
+      "hints": [
+        "What's being used as proof for what?",
+        "If you removed the book's own claim about itself, what evidence would be left?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "This may appear to offer support, but verify whether the premise adds independent evidence or restates the conclusion."
+    },
+    {
+      "id": "straw_01",
+      "fallacy": "straw_man",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Maybe we should have some limits on screen time for younger kids."
+        },
+        {
+          "speaker": "tri",
+          "text": "So you want to ban all technology and send us back to the Stone Age?! That's ridiculous."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Straw Man",
+        "plain": "Straw man: attacking a distorted or exaggerated version of the argument rather than the actual position.",
+        "tell": "Watch for: a response that restates the opponent's position in an exaggerated or distorted form."
+      },
+      "hints": [
+        "Did the second speaker respond to what was actually said?",
+        "What's the gap between what Hex actually proposed and what Tri is attacking?"
+      ],
+      "wrong_feedback": "That panel was a reasonable point about screen time. Look for the panel that wildly EXAGGERATES what was actually said.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "straw_02",
+      "fallacy": "straw_man",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "I think homework should be shorter so we have time for other activities."
+        },
+        {
+          "speaker": "tri",
+          "text": "Oh so you just want students to learn nothing and be lazy all day?"
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Straw Man",
+        "plain": "Straw man: attacking a distorted or exaggerated version of the argument rather than the actual position.",
+        "tell": "Watch for: a response that restates the opponent's position in an exaggerated or distorted form."
+      },
+      "hints": [
+        "Did Tri respond to what was actually said?",
+        "How did 'shorter homework' become 'learn nothing and be lazy'? Where's the jump?"
+      ],
+      "wrong_feedback": "That panel was just a moderate suggestion about homework. Find the panel that blows it up into something absurd.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adhom_01",
+      "fallacy": "ad_hominem",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "I think we should reduce our school's carbon footprint by using less single-use plastic."
+        },
+        {
+          "speaker": "tri",
+          "text": "Why should we listen to you? You can't even dress yourself properly — look at those shoes."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Ad Hominem",
+        "plain": "Ad hominem: attacking the speaker's character or circumstances rather than addressing their argument.",
+        "tell": "Watch for: a response that attacks the speaker's character rather than addressing their argument."
+      },
+      "hints": [
+        "Is Tri talking about the plastic idea, or about Hex's shoes?",
+        "Is Tri talking about the plastic idea, or about something completely unrelated?"
+      ],
+      "wrong_feedback": "That panel made a claim about plastic. The fallacy is in the panel that attacks the PERSON instead of the argument.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adhom_02",
+      "fallacy": "ad_hominem",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Studies show that four-day school weeks improve student wellbeing."
+        },
+        {
+          "speaker": "tri",
+          "text": "The person who wrote that study dropped out of university — so obviously their research is wrong."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Ad Hominem",
+        "plain": "Ad hominem: attacking the speaker's character or circumstances rather than addressing their argument.",
+        "tell": "Watch for: a response that attacks the speaker's character rather than addressing their argument."
+      },
+      "hints": [
+        "Is the argument about the research, or about the researcher?",
+        "What's being judged here — the research or the researcher's personal history?"
+      ],
+      "wrong_feedback": "That panel reported research findings. The fallacy is in the panel that dismisses the RESEARCHER rather than the research.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "redherring_01",
+      "fallacy": "red_herring",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "I know I was caught cheating on the exam, but what about all the other students who cheat too?"
+        },
+        {
+          "speaker": "tri",
+          "text": "That doesn't answer the question about YOUR actions. Focus."
+        }
+      ],
+      "break_target": 0,
+      "reveal": {
+        "name": "Red Herring",
+        "plain": "Red herring: introducing an irrelevant consideration to divert attention from the original issue.",
+        "tell": "Watch for: a response that shifts to an unrelated topic to avoid the original question."
+      },
+      "hints": [
+        "Is Hex addressing the cheating accusation, or changing the subject?",
+        "Is Hex answering the cheating accusation, or pointing somewhere else entirely?"
+      ],
+      "wrong_feedback": "That panel raised the real issue — cheating. The fallacy is in the response that changes the subject to distract.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "redherring_02",
+      "fallacy": "red_herring",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Why didn't you do the group project work you promised?"
+        },
+        {
+          "speaker": "tri",
+          "text": "You know, I've been really stressed lately. Did you see that amazing sunset yesterday? Nature is so healing."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Red Herring",
+        "plain": "Red herring: introducing an irrelevant consideration to divert attention from the original issue.",
+        "tell": "Watch for: a response that shifts to an unrelated topic to avoid the original question."
+      },
+      "hints": [
+        "Is Tri answering the question, or steering somewhere else?",
+        "What was the original question, and where did the conversation go instead?"
+      ],
+      "wrong_feedback": "That panel was the legitimate question. Find the panel that steers the conversation somewhere completely irrelevant.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adpopulum_01",
+      "fallacy": "ad_populum",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Everyone at school is getting that new phone — it must be the best one."
+        },
+        {
+          "speaker": "tri",
+          "text": "That doesn't make it the best. Popularity and quality aren't the same thing."
+        }
+      ],
+      "break_target": 0,
+      "reveal": {
+        "name": "Bandwagon / Ad Populum",
+        "plain": "Ad populum: treating majority opinion as evidence of truth or correctness.",
+        "tell": "Watch for: an appeal to popularity or consensus as evidence of truth."
+      },
+      "hints": [
+        "Does popularity prove quality?",
+        "If millions of people believed something false, would it become true?"
+      ],
+      "wrong_feedback": "Think about it: does popularity equal quality? The fallacy is in the claim that 'everyone does it so it must be best.'",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adpopulum_02",
+      "fallacy": "ad_populum",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "Over 75% of people in the poll agreed — so obviously this policy is the right decision."
+        }
+      ],
+      "reveal": {
+        "name": "Bandwagon / Ad Populum",
+        "plain": "Ad populum: treating majority opinion as evidence of truth or correctness.",
+        "tell": "Watch for: an appeal to popularity or consensus as evidence of truth."
+      },
+      "hints": [
+        "Does agreement prove correctness?",
+        "If 75% of people agreed the Earth was flat, would that make it flat?"
+      ],
+      "wrong_feedback": "Note: this is a single-panel argument. The error is in treating majority opinion as proof of correctness.",
+      "reasoning_status": "fallacious",
+      "break_zone": [
+        53,
+        86
+      ]
+    },
+    {
+      "id": "tuquoque_01",
+      "fallacy": "tu_quoque",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "You really shouldn't vape — it's terrible for your health."
+        },
+        {
+          "speaker": "tri",
+          "text": "Oh please, YOU vape all the time! You're such a hypocrite."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Tu Quoque",
+        "plain": "Tu quoque: dismissing a claim because the speaker is allegedly inconsistent.",
+        "tell": "Watch for: rejecting advice or a claim because the speaker does not follow it themselves."
+      },
+      "hints": [
+        "Does Hex's own behavior change whether vaping is unhealthy?",
+        "Even if Hex vapes, does that change whether vaping is unhealthy?"
+      ],
+      "wrong_feedback": "That panel gave health advice — which might be factually correct regardless of who says it. The fallacy is in the deflection.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "slope_01",
+      "fallacy": "slippery_slope",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "If we let students use phones at lunch... then they'll use them in class... then they'll stop paying attention entirely... then they'll fail all their exams... then they'll drop out... then society will collapse!"
+        }
+      ],
+      "break_zone": [
+        76,
+        119
+      ],
+      "reveal": {
+        "name": "Slippery Slope",
+        "plain": "Slippery slope: asserting without evidence that one step will lead to a chain of extreme consequences.",
+        "tell": "Watch for: a chain of predicted consequences without evidence connecting each step."
+      },
+      "hints": [
+        "Where does a reasonable prediction become wild speculation?",
+        "At which specific step does this chain stop being reasonable and start being fantasy?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A possible next step is not yet a guaranteed chain of disasters. Find the leap that turns a possibility into certainty."
+    },
+    {
+      "id": "slope_02",
+      "fallacy": "slippery_slope",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "If we lower the voting age to 16, next they'll want 14-year-olds voting, then 12-year-olds, then toddlers — where does it end?!"
+        }
+      ],
+      "break_zone": [
+        73,
+        105
+      ],
+      "reveal": {
+        "name": "Slippery Slope",
+        "plain": "Slippery slope: asserting without evidence that one step will lead to a chain of extreme consequences.",
+        "tell": "Watch for: 'If we allow this... then THIS will happen...' with no proof connecting the steps."
+      },
+      "hints": [
+        "Does 16 → 14 → 12 → toddlers logically follow?",
+        "Is there any evidence that one reasonable change leads to all these extremes?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A possible next step is not yet a guaranteed chain of disasters. Find the leap that turns a possibility into certainty."
+    },
+    {
+      "id": "falsecause_01",
+      "fallacy": "false_cause",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "I wore my lucky socks and then aced the test. These socks clearly made me smarter."
+        }
+      ],
+      "break_zone": [
+        46,
+        81
+      ],
+      "reveal": {
+        "name": "False Cause",
+        "plain": "False cause (post hoc): inferring causation from temporal sequence alone.",
+        "tell": "Watch for: inferring causation from sequence alone (post hoc ergo propter hoc)."
+      },
+      "hints": [
+        "Does 'after' mean 'because of'?",
+        "What else happened before the test that might explain the good grade?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "Two events occurring together is not enough to show that one caused the other. Look for the unsupported causal leap."
+    },
+    {
+      "id": "falsecause_02",
+      "fallacy": "false_cause",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Ever since they changed the school logo, our sports teams have been losing. The new logo is clearly bad luck."
+        }
+      ],
+      "break_zone": [
+        76,
+        108
+      ],
+      "reveal": {
+        "name": "False Cause",
+        "plain": "False cause (post hoc): inferring causation from temporal sequence alone.",
+        "tell": "Watch for: inferring causation from sequence alone (post hoc ergo propter hoc)."
+      },
+      "hints": [
+        "Is it the logo, or could there be other reasons the team is losing?",
+        "Besides the logo change, what OTHER reasons might explain the team's losing streak?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "Two events occurring together is not enough to show that one caused the other. Look for the unsupported causal leap."
+    },
+    {
+      "id": "falsedich_01",
+      "fallacy": "false_dichotomy",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "Either you're with us 100%, or you're against us. There's no middle ground."
+        }
+      ],
+      "break_zone": [
+        50,
+        74
+      ],
+      "reveal": {
+        "name": "False Dichotomy",
+        "plain": "False dichotomy: presenting only two alternatives when more options exist.",
+        "tell": "Watch for: an argument that treats two alternatives as exhaustive when other possibilities exist."
+      },
+      "hints": [
+        "Are these really the only two possibilities?",
+        "Are '100% support' and 'total opposition' really the only two possible positions?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The argument frames two options as exhaustive. Look for the claim that erases the other possibilities."
+    },
+    {
+      "id": "falsedich_02",
+      "fallacy": "false_dichotomy",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "We either ban all AI in schools completely, or we let students cheat on everything. Pick one."
+        }
+      ],
+      "break_zone": [
+        44,
+        82
+      ],
+      "reveal": {
+        "name": "False Dichotomy",
+        "plain": "False dichotomy: presenting only two alternatives when more options exist.",
+        "tell": "Watch for: an argument that treats two alternatives as exhaustive when other possibilities exist."
+      },
+      "hints": [
+        "Are 'ban everything' and 'allow cheating' really the only options?",
+        "Between 'ban everything' and 'allow cheating' — what middle-ground options can you think of?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The argument frames two options as exhaustive. Look for the claim that erases the other possibilities."
+    },
+    {
+      "id": "hastygen_01",
+      "fallacy": "hasty_generalisation",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "I met two people from Brisbane and they were both rude. All Brisbanites must be rude people."
+        }
+      ],
+      "break_zone": [
+        56,
+        91
+      ],
+      "reveal": {
+        "name": "Hasty Generalisation",
+        "plain": "Hasty generalisation: drawing a general conclusion from an insufficient sample.",
+        "tell": "Watch for: a generalisation based on too few instances."
+      },
+      "hints": [
+        "Is two people enough to judge millions?",
+        "What would you need to know before making a claim about millions of people?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A small or vivid sample can be interesting, but it cannot automatically support a claim about everyone."
+    },
+    {
+      "id": "hastygen_02",
+      "fallacy": "hasty_generalisation",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "My cousin tried meditation once and said it was boring. Meditation is clearly a waste of time for everyone."
+        }
+      ],
+      "break_zone": [
+        67,
+        106
+      ],
+      "reveal": {
+        "name": "Hasty Generalisation",
+        "plain": "Hasty generalisation: drawing a general conclusion from an insufficient sample.",
+        "tell": "Watch for: a generalisation based on too few instances."
+      },
+      "hints": [
+        "One person's experience = universal truth?",
+        "How many people would you need to test something on before declaring it true for everyone?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A small or vivid sample can be interesting, but it cannot automatically support a claim about everyone."
+    },
+    {
+      "id": "equiv_03",
+      "fallacy": "equivocation",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "The sign said 'fine for parking here.' That means it's fine — as in, okay — to park here!"
+        }
+      ],
+      "break_zone": [
+        50,
+        75
+      ],
+      "reveal": {
+        "name": "Equivocation",
+        "plain": "Equivocation occurs when a single term shifts meaning between premises and conclusion.",
+        "tell": "Watch for: a key term that changes meaning between premises and conclusion."
+      },
+      "hints": [
+        "What does 'fine' mean in each case?",
+        "Read each 'fine' aloud. Do they sound like the same word doing the same job?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The conclusion follows from the premises, but the argument relies on a term that shifts in meaning (equivocation)."
+    },
+    {
+      "id": "loaded_03",
+      "fallacy": "loaded_question",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "How long have you been pretending to care about this issue?"
+        }
+      ],
+      "break_zone": [
+        23,
+        41
+      ],
+      "reveal": {
+        "name": "Loaded Question",
+        "plain": "A question that buries an unproven assumption inside itself.",
+        "tell": "Watch for: a question that assumes something bad before you even answer."
+      },
+      "hints": [
+        "What does this question assume before you can answer?",
+        "What would someone have to already believe for this question to make sense?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The question is doing more than asking: it smuggles in a claim you are expected to accept before you can answer."
+    },
+    {
+      "id": "circular_03",
+      "fallacy": "circular_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "This medicine works because it's effective, and we know it's effective because it works."
+        }
+      ],
+      "break_zone": [
+        48,
+        87
+      ],
+      "reveal": {
+        "name": "Circular Reasoning",
+        "plain": "Circular reasoning: the premise assumes the truth of the conclusion rather than providing independent evidence.",
+        "tell": "Watch for: circular reasoning, where the premise assumes the truth of the conclusion."
+      },
+      "hints": [
+        "Can you separate the claim from the evidence?",
+        "Try swapping the two halves — does the argument change? Why does that matter?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "This may appear to offer support, but verify whether the premise adds independent evidence or restates the conclusion."
+    },
+    {
+      "id": "straw_03",
+      "fallacy": "straw_man",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "I think we should have a shorter school day on Fridays."
+        },
+        {
+          "speaker": "tri",
+          "text": "So you're saying we should just abolish education entirely and let kids run wild?"
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Straw Man",
+        "plain": "Straw man: attacking a distorted or exaggerated version of the argument rather than the actual position.",
+        "tell": "Watch for: a response that restates the opponent's position in an exaggerated or distorted form."
+      },
+      "hints": [
+        "Did the second speaker respond to the actual proposal?",
+        "Did Tri respond to Hex's actual proposal or to a much bigger, scarier one?"
+      ],
+      "wrong_feedback": "That was the original reasonable proposal. Now find the panel that turns it into an extreme parody.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adhom_03",
+      "fallacy": "ad_hominem",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Renewable energy is now cheaper than coal in most countries."
+        },
+        {
+          "speaker": "tri",
+          "text": "You failed Year 10 science — I'm not taking energy advice from you."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Ad Hominem",
+        "plain": "Ad hominem: attacking the speaker's character or circumstances rather than addressing their argument.",
+        "tell": "Watch for: a response that attacks the speaker's character rather than addressing their argument."
+      },
+      "hints": [
+        "Is the response about the energy claim or about the speaker's grades?",
+        "Even if someone failed Year 10 science, could they still be right about energy prices?"
+      ],
+      "wrong_feedback": "That panel stated a factual claim about energy. The fallacy is in the panel that attacks the SPEAKER instead of the facts.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "redherring_03",
+      "fallacy": "red_herring",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "You promised to help with the assignment. Why didn't you show up?"
+        },
+        {
+          "speaker": "tri",
+          "text": "Have you seen the new Marvel movie yet? The special effects are incredible."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Red Herring",
+        "plain": "Red herring: introducing an irrelevant consideration to divert attention from the original issue.",
+        "tell": "Watch for: a response that shifts to an unrelated topic to avoid the original question."
+      },
+      "hints": [
+        "Is the response about the assignment or about something else entirely?",
+        "Is Tri addressing the broken promise, or opening a completely new topic?"
+      ],
+      "wrong_feedback": "That panel was the fair question about a broken promise. The other panel dodges it entirely.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "adpopulum_03",
+      "fallacy": "ad_populum",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "Ten million people have downloaded this app. It must be the most useful tool available."
+        }
+      ],
+      "reveal": {
+        "name": "Bandwagon / Ad Populum",
+        "plain": "Ad populum: treating majority opinion as evidence of truth or correctness.",
+        "tell": "Watch for: an appeal to popularity or consensus as evidence of truth."
+      },
+      "hints": [
+        "Does download count equal usefulness?",
+        "What's the difference between 'popular' and 'useful'? Are they the same thing?"
+      ],
+      "reasoning_status": "fallacious",
+      "break_zone": [
+        48,
+        86
+      ],
+      "wrong_feedback": "Popularity can tell us what people prefer. It does not, by itself, prove that a belief or decision is correct."
+    },
+    {
+      "id": "tuquoque_02",
+      "fallacy": "tu_quoque",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "You should really stop eating so much junk food — it's damaging your health."
+        },
+        {
+          "speaker": "tri",
+          "text": "You ate a whole pizza last weekend! You have no right to tell me what to eat."
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Tu Quoque",
+        "plain": "Tu quoque: dismissing a claim because the speaker is allegedly inconsistent.",
+        "tell": "Watch for: rejecting advice or a claim because the speaker does not follow it themselves."
+      },
+      "hints": [
+        "Does Hex eating pizza change whether junk food is unhealthy?",
+        "Does Hex eating pizza change whether junk food damages your health?"
+      ],
+      "wrong_feedback": "That panel made a valid point about health. The fallacy dismisses the point just because the speaker also eats junk food.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "tuquoque_03",
+      "fallacy": "tu_quoque",
+      "shape": "exchange",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "You really need to start saving money instead of spending it all."
+        },
+        {
+          "speaker": "tri",
+          "text": "Oh that's rich coming from you — you bought new shoes just yesterday!"
+        }
+      ],
+      "break_target": 1,
+      "reveal": {
+        "name": "Tu Quoque",
+        "plain": "Tu quoque: dismissing a claim because the speaker is allegedly inconsistent.",
+        "tell": "Watch for: rejecting advice or a claim because the speaker does not follow it themselves."
+      },
+      "hints": [
+        "Does Hex buying shoes change whether saving money is good advice?",
+        "If someone gives good advice but doesn't follow it themselves — is the advice still good?"
+      ],
+      "wrong_feedback": "That advice about saving money is sound. The fallacy is rejecting good advice because the giver doesn't always follow it.",
+      "reasoning_status": "fallacious"
+    },
+    {
+      "id": "slope_03",
+      "fallacy": "slippery_slope",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "If we allow students to resubmit assignments... then they'll stop trying the first time... then grades will become meaningless... then universities will stop accepting our graduates!"
+        }
+      ],
+      "break_zone": [
+        91,
+        126
+      ],
+      "reveal": {
+        "name": "Slippery Slope",
+        "plain": "Slippery slope: asserting without evidence that one step will lead to a chain of extreme consequences.",
+        "tell": "Watch for: 'If we allow this... then THIS will happen...' with no proof connecting the steps."
+      },
+      "hints": [
+        "Does one resubmission policy really lead to universities rejecting everyone?",
+        "Between 'resubmit assignments' and 'universities collapse' — how many unsupported leaps can you count?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A possible next step is not yet a guaranteed chain of disasters. Find the leap that turns a possibility into certainty."
+    },
+    {
+      "id": "falsecause_03",
+      "fallacy": "false_cause",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "I started drinking green tea every morning and my grades improved. Green tea definitely makes you smarter."
+        }
+      ],
+      "break_zone": [
+        67,
+        105
+      ],
+      "reveal": {
+        "name": "False Cause",
+        "plain": "False cause (post hoc): inferring causation from temporal sequence alone.",
+        "tell": "Watch for: inferring causation from sequence alone (post hoc ergo propter hoc)."
+      },
+      "hints": [
+        "Could there be other reasons your grades improved?",
+        "What ELSE changed in your life around the time your grades improved?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "Two events occurring together is not enough to show that one caused the other. Look for the unsupported causal leap."
+    },
+    {
+      "id": "falsedich_03",
+      "fallacy": "false_dichotomy",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "You can either pursue a creative career and be poor, or do something boring and be wealthy. Those are your choices."
+        }
+      ],
+      "break_zone": [
+        92,
+        114
+      ],
+      "reveal": {
+        "name": "False Dichotomy",
+        "plain": "False dichotomy: presenting only two alternatives when more options exist.",
+        "tell": "Watch for: an argument that treats two alternatives as exhaustive when other possibilities exist."
+      },
+      "hints": [
+        "Are those really the only two life paths?",
+        "Can you name three careers that are neither starving-artist-poor nor boring-but-wealthy?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "The argument frames two options as exhaustive. Look for the claim that erases the other possibilities."
+    },
+    {
+      "id": "hastygen_03",
+      "fallacy": "hasty_generalisation",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "My neighbour's son did an apprenticeship and now earns great money. Clearly, university is a waste of time for everyone."
+        }
+      ],
+      "break_zone": [
+        68,
+        119
+      ],
+      "reveal": {
+        "name": "Hasty Generalisation",
+        "plain": "Hasty generalisation: drawing a general conclusion from an insufficient sample.",
+        "tell": "Watch for: a generalisation based on too few instances."
+      },
+      "hints": [
+        "Does one success story prove university is worthless for all?",
+        "If you met one successful apprentice and one struggling university graduate, would your conclusion change?"
+      ],
+      "reasoning_status": "fallacious",
+      "wrong_feedback": "A small or vivid sample can be interesting, but it cannot automatically support a claim about everyone."
+    },
+    {
+      "id": "clean_01",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Studies show students who sleep 8+ hours score 15% higher on tests. Therefore, schools should consider later start times to improve academic outcomes."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "This argument cites evidence, draws a reasonable conclusion, and proposes a proportional solution.",
+        "tell": "Sound reasoning: evidence → plausible mechanism → proportional response."
+      },
+      "hints": [
+        "Does the evidence actually support the conclusion?",
+        "The study shows a correlation with a plausible causal mechanism — sleep affects cognitive performance. The proposed solution is proportional."
+      ],
+      "clean_explanation": "Valid: cites specific evidence (15% improvement), proposes a proportional solution (later start times, not 'abolish mornings'), and the causal mechanism (sleep → cognition) is well-established.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_02",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "If we raise the minimum wage, some small businesses might struggle. But the evidence from cities that have done this shows overall employment didn't drop — workers just had more money to spend locally. So on balance, it's worth trying."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Acknowledges a counterargument, cites evidence against it, and draws a measured conclusion.",
+        "tell": "Good reasoning: acknowledges tradeoffs, uses evidence, concludes cautiously ('on balance, worth trying')."
+      },
+      "hints": [
+        "Does this argument ignore counterevidence or address it?",
+        "It explicitly acknowledges the counterargument (businesses might struggle) and responds with evidence — that's what good reasoning looks like."
+      ],
+      "clean_explanation": "Valid: acknowledges the opposing concern, cites specific evidence from real cities, and draws a measured conclusion ('worth trying' not 'will definitely work').",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_03",
+      "fallacy": "sound_reasoning",
+      "shape": "exchange",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "We should ban phones in classrooms — they're distracting and studies link phone use to lower grades."
+        },
+        {
+          "speaker": "tri",
+          "text": "That's a fair point about distraction, but phones also give students access to research tools and calculators. Maybe we need a policy that allows guided use rather than a total ban."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Tri engages with Hex's evidence while offering a nuanced alternative — this is good-faith discourse.",
+        "tell": "Productive disagreement: acknowledges the valid concern, adds relevant counterpoint, proposes compromise."
+      },
+      "hints": [
+        "Is Tri attacking Hex or engaging with the argument?",
+        "Tri explicitly acknowledges Hex's point ('fair point about distraction') and adds a constructive alternative. This is how good arguments work."
+      ],
+      "clean_explanation": "Valid: Tri engages with the substance (distraction evidence), adds relevant counter-evidence (educational tools), and proposes a nuanced compromise rather than dismissing or exaggerating.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_04",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "This candidate has no political experience and made several false claims during the debate. Those are relevant reasons to question whether they're ready for office."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Citing specific, job-relevant criticisms of a candidate's qualifications is legitimate political argument.",
+        "tell": "Valid critique: the criticisms are specific (no experience, false claims) and directly relevant to the job (readiness for office)."
+      },
+      "hints": [
+        "Are these criticisms relevant to the candidate's qualifications?",
+        "Political experience and honesty are directly relevant to fitness for office — this isn't an attack on character, it's an argument about qualifications."
+      ],
+      "clean_explanation": "Valid: the criticisms are specific (no experience, false claims), job-relevant (readiness for office), and evidence-based. This is critique, not ad hominem.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_05",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "The new recycling program costs more upfront, but the council's analysis shows it will save $2 million over ten years through reduced landfill fees and recovered materials. The math checks out."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Cites a specific cost-benefit analysis with named savings mechanisms — verifiable, proportional reasoning.",
+        "tell": "Good reasoning: acknowledges the cost concern, provides specific figures and mechanisms, draws conclusion from evidence."
+      },
+      "hints": [
+        "Does this argument provide evidence or just assert?",
+        "It cites a specific analysis ($2M over 10 years), names the mechanisms (landfill fees, materials), and uses cautious language ('the math checks out')."
+      ],
+      "clean_explanation": "Valid: acknowledges the counterpoint (upfront cost), provides specific verifiable figures, names causal mechanisms, and grounds the conclusion in analysis rather than assertion.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_06",
+      "fallacy": "sound_reasoning",
+      "shape": "exchange",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Everyone I know is switching to that new streaming service — it's clearly the best one."
+        },
+        {
+          "speaker": "tri",
+          "text": "Popularity doesn't tell us about quality. What features does it have that the others don't? Let's actually compare them."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Tri correctly identifies the bandwagon fallacy AND requests actual evidence — this IS the critical thinking we're teaching.",
+        "tell": "Metacognition bonus: Tri is doing exactly what this game teaches — spotting a fallacy and asking for real evidence."
+      },
+      "hints": [
+        "Is Tri making a fallacy, or pointing one out?",
+        "Tri is literally demonstrating the skill this game teaches — identifying the bandwagon fallacy and redirecting to evidence."
+      ],
+      "clean_explanation": "Valid (and meta): Tri correctly identifies the bandwagon fallacy in Hex's argument and pivots to a request for substantive comparison. This IS the skill being taught.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_07",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "Three independent studies found that students who eat breakfast perform better on morning exams. The effect is modest (3-5% improvement) but consistent. Schools should consider offering breakfast programs where feasible."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Multiple independent studies, acknowledges limitations (modest effect), proposes proportional and conditional action.",
+        "tell": "Strong reasoning: multiple sources, honest about effect size, conditional proposal ('where feasible')."
+      },
+      "hints": [
+        "How many sources are cited? Are limitations acknowledged?",
+        "Three independent studies, effect size stated honestly (3-5%), proposal is conditional ('where feasible') — this is careful, evidence-based reasoning."
+      ],
+      "clean_explanation": "Valid: cites multiple independent studies, quantifies the effect honestly (modest 3-5%), and proposes action conditional on feasibility — proportionate to the evidence.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_08",
+      "fallacy": "sound_reasoning",
+      "shape": "exchange",
+      "reasoning_status": "clean",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "We shouldn't teach climate change in schools — it's just a theory and scientists disagree about it."
+        },
+        {
+          "speaker": "hex",
+          "text": "Actually, 97% of climate scientists agree humans are causing warming. And in science, 'theory' means a well-tested explanation, not a guess. These are important distinctions students should understand."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "Hex corrects factual errors with specific evidence (97% consensus) and clarifies the meaning of 'theory' — this is good rebuttal.",
+        "tell": "Effective rebuttal: cites specific evidence (97% consensus figure), clarifies terminology ('theory' in science), engages with substance."
+      },
+      "hints": [
+        "Is Hex attacking Tri or correcting factual inaccuracies?",
+        "Hex provides a specific statistic (97%) and clarifies terminology — this addresses the substance of the disagreement."
+      ],
+      "clean_explanation": "Valid: Hex provides specific evidence (97% consensus), corrects a terminology misunderstanding ('theory' in scientific vs colloquial usage), and connects back to the educational value of the distinction.",
+      "wrong_feedback": "This reasoning provides relevant support for its conclusion. Recheck the evidence and the scope of the claim before deciding it breaks."
+    },
+    {
+      "id": "clean_09",
+      "reasoning_status": "clean",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "The library is open until 5 pm on weekdays. It is 4:20 pm on Wednesday, so the library is still open."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "The conclusion follows from the stated time and rule.",
+        "tell": "A sound argument links a relevant reason to a limited conclusion."
+      },
+      "hints": [
+        "What rule about the library's closing time is stated?",
+        "Wednesday at 4:20 pm falls before 5 pm, so the conclusion follows from the rule."
+      ],
+      "wrong_feedback": "The stated opening-hours rule directly supports the conclusion about Wednesday at 4:20 pm.",
+      "clean_explanation": "Valid: the argument applies a stated weekday closing rule to a time that falls before closing."
+    },
+    {
+      "id": "clean_10",
+      "reasoning_status": "clean",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "tri",
+          "text": "The weather service predicts heavy rain this afternoon. Taking an umbrella is a sensible precaution."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "The evidence gives a relevant reason for the precaution.",
+        "tell": "Sound practical reasoning does not promise certainty; it supports an appropriate response."
+      },
+      "hints": [
+        "Does a forecast need to guarantee rain before it can guide a sensible choice?",
+        "A credible forecast gives a relevant reason to take a low-cost precaution such as an umbrella."
+      ],
+      "wrong_feedback": "The forecast does not promise certainty; it gives a relevant reason for an appropriate precaution.",
+      "clean_explanation": "Valid: a credible weather prediction supports a proportionate practical response without claiming certainty."
+    },
+    {
+      "id": "clean_11",
+      "reasoning_status": "clean",
+      "fallacy": "sound_reasoning",
+      "shape": "chain",
+      "panels": [
+        {
+          "speaker": "hex",
+          "text": "The lab instructions say goggles are required before handling the solution. We are about to handle the solution, so we should put on goggles."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "The conclusion applies the stated safety rule to this case.",
+        "tell": "A rule can support a conclusion when its condition is actually met."
+      },
+      "hints": [
+        "What condition does the safety rule give for wearing goggles?",
+        "The condition is about to be met, so applying the safety rule is justified."
+      ],
+      "wrong_feedback": "The stated condition for the safety rule is met, so the conclusion properly applies the rule.",
+      "clean_explanation": "Valid: the argument applies an explicit safety rule because its condition is about to be satisfied."
+    },
+    {
+      "id": "clean_12",
+      "reasoning_status": "clean",
+      "fallacy": "sound_reasoning",
+      "shape": "sentence",
+      "panels": [
+        {
+          "speaker": "circle",
+          "text": "The survey reports the views of the students who answered it. It does not claim to prove what every student in Australia believes."
+        }
+      ],
+      "reveal": {
+        "name": "Reasoning Holds",
+        "plain": "The claim stays within the limits of its evidence.",
+        "tell": "Sound conclusions are proportionate to the evidence available."
+      },
+      "hints": [
+        "Does the conclusion claim more than the survey can show?",
+        "The conclusion stays within the group that answered the survey rather than generalising to every student."
+      ],
+      "wrong_feedback": "The claim remains limited to the students who answered, which matches the evidence available.",
+      "clean_explanation": "Valid: the conclusion is proportionate to the survey evidence and explicitly avoids overgeneralising."
+    }
+  ],
+  "biases": [
+    {
+      "id": "bias_confirmation",
+      "name": "Confirmation Bias",
+      "description": "The tendency to seek out information that confirms what you already believe, while ignoring contrary evidence.",
+      "interlude_type": "grid_fade",
+      "scenario": "You believe your friend is always late. Which of these do you notice?",
+      "options": [
+        {
+          "text": "The 3 times they were late this week",
+          "biased": true
+        },
+        {
+          "text": "The 5 times they were on time this week",
+          "biased": false
+        }
+      ]
+    },
+    {
+      "id": "bias_anchoring",
+      "name": "Anchoring Bias",
+      "description": "The tendency to rely too heavily on the first piece of information you receive.",
+      "interlude_type": "price_anchor",
+      "scenario": "A shop advertises shoes as 'WAS $300, NOW $150!' The real value is $80. Does $150 feel like a good deal?",
+      "anchor_value": 300,
+      "true_value": 80,
+      "sale_value": 150
+    },
+    {
+      "id": "bias_availability",
+      "name": "Availability Heuristic",
+      "description": "Overestimating the likelihood of events that are easy to remember (often because they're vivid or recent).",
+      "interlude_type": "risk_resize",
+      "scenario": "Which kills more people each year in Australia?",
+      "vivid_risk": {
+        "name": "Shark attacks",
+        "deaths": 2
+      },
+      "actual_risk": {
+        "name": "Falling out of bed",
+        "deaths": 30
+      }
+    },
+    {
+      "id": "bias_framing",
+      "name": "Framing Effect",
+      "description": "The same information feels different depending on how it's presented.",
+      "interlude_type": "frame_flip",
+      "scenario": "Same fact, two frames:",
+      "frame_a": "This surgery has a 90% survival rate.",
+      "frame_b": "This surgery has a 10% death rate.",
+      "question": "Which frame makes the surgery feel safer?"
+    },
+    {
+      "id": "bias_halo",
+      "name": "Halo Effect",
+      "description": "Letting one positive trait (like attractiveness) colour your judgment of everything else about a person.",
+      "interlude_type": "halo_detach",
+      "scenario": "A famous celebrity endorses a political candidate. Does their fame mean their political views are correct?",
+      "trait_positive": "Famous and attractive",
+      "trait_judged": "Political opinions (unrelated)"
+    },
+    {
+      "id": "bias_dunning_kruger",
+      "name": "Dunning-Kruger Effect",
+      "description": "People with low ability tend to overestimate their competence, while experts tend to underestimate theirs.",
+      "interlude_type": "confidence_curve",
+      "scenario": "After one guitar lesson, you feel pretty confident. But after 100 lessons, you realise how much you still don't know. Where are you on this curve?",
+      "stages": [
+        "Knows nothing",
+        "One lesson: feels like a pro",
+        "Ten lessons: starting to realise",
+        "Hundred lessons: 'I know nothing'"
+      ]
+    }
+  ]
+}

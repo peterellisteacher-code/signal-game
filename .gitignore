@@ -1,0 +1,30 @@
+# Godot 4 .gitignore
+
+# Editor import cache — regenerable, do NOT commit
+.godot/
+
+# Web/export build output — build artifact, regenerable
+build/
+export/
+
+# Godot mono/C# (unused here, but safe)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Backup / OS junk
+*.bak
+*.bak.*
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# QA captures & tooling output (not part of the game)
+qa/*.png
+
+# IMPORTANT — these MUST stay committed (Godot needs them):
+#   *.import         (per-asset import settings)
+#   export_presets.cfg
+#   netlify.toml
+#   project.godot, scenes/, scripts/, assets/, tests/, shaders/
